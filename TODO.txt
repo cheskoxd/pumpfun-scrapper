@@ -1,0 +1,11 @@
+TODO
+
+[X] Open Coin Page
+[X] Load Metadata
+[X] Pull transactions
+   every x seconds
+[X] Store Transaction
+   Data in DB
+   TOMORROW
+[] Get chat stream
+[] Store chats
